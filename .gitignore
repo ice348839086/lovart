@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+images/lovart_*
+audio/
+output.mp4
+.lovart/
